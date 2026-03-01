@@ -1,0 +1,4 @@
+Model,AUC,Accuracy,F1,Precision,Recall
+LogisticRegression,0.8872,0.9631,0.9458,0.9396,0.9631
+RandomForest,0.8954,0.9643,0.9489,0.9544,0.9643
+GBTClassifier,0.8922,0.9613,0.9531,0.9492,0.9613

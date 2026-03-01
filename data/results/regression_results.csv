@@ -1,0 +1,4 @@
+Model,RMSE,MAE,R2
+LinearRegression,0.0615,0.0445,0.9999
+RandomForest,0.324,0.1926,0.9985
+GBTRegressor,0.3554,0.2425,0.9982

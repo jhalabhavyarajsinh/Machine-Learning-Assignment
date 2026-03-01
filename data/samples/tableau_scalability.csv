@@ -1,0 +1,10 @@
+type,partitions,time_s,speedup
+strong,2,6.936,1.0
+strong,4,4.606,1.506
+strong,8,17.176,0.404
+strong,16,4.529,1.532
+strong,32,5.108,1.358
+weak,4,0.805,1.0
+weak,8,1.319,1.0
+weak,16,1.904,1.0
+weak,32,4.445,1.0

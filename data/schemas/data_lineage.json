@@ -1,0 +1,17 @@
+{
+  "source": "/home/sayan/Bhavayaraj/weather_data.csv",
+  "source_format": "CSV (comma-separated, Windows line endings)",
+  "source_size_gb": "~1.1",
+  "source_rows": 3871948,
+  "rows_after_clean": 954992,
+  "rows_dropped": 2916956,
+  "output_format": "Parquet (gzip, partitioned by year/month)",
+  "output_path": "/home/sayan/Bhavayaraj/project/data/parquet_weather",
+  "schema_path": "/home/sayan/Bhavayaraj/project/data/schemas/weather_schema.json",
+  "sample_path": "/home/sayan/Bhavayaraj/project/data/samples/weather_sample.csv",
+  "partitioning_key": [
+    "year",
+    "month"
+  ],
+  "num_partitions": 9
+}

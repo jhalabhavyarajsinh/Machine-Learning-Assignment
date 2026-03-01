@@ -1,0 +1,50 @@
+{
+  "LinearRegression (MLlib)": {
+    "RMSE": 0.0615,
+    "MAE": 0.0445,
+    "R2": 0.9999
+  },
+  "RandomForestRegressor (MLlib)": {
+    "RMSE": 0.324,
+    "MAE": 0.1926,
+    "R2": 0.9985
+  },
+  "GBTRegressor (MLlib CV)": {
+    "RMSE": 0.3554,
+    "MAE": 0.2425,
+    "R2": 0.9982
+  },
+  "LogisticRegression (MLlib)": {
+    "AUC": 0.8872,
+    "Accuracy": 0.9631,
+    "F1": 0.9458
+  },
+  "RandomForestClassifier (MLlib)": {
+    "AUC": 0.8954,
+    "Accuracy": 0.9643,
+    "F1": 0.9489
+  },
+  "GBTClassifier (MLlib CV)": {
+    "AUC": 0.8922,
+    "Accuracy": 0.9613,
+    "F1": 0.9531
+  },
+  "Ridge (sklearn, 50k)": {
+    "RMSE": 0.0303,
+    "MAE": 0.0195,
+    "R2": 1.0
+  },
+  "RF Regression (sklearn, 50k)": {
+    "RMSE": 0.0943,
+    "MAE": 0.0149,
+    "R2": 0.9997
+  },
+  "LogReg (sklearn, 50k)": {
+    "AUC": 0.8694,
+    "Accuracy": 0.9694
+  },
+  "GBT (sklearn, 50k)": {
+    "AUC": 0.8875,
+    "Accuracy": 0.9701
+  }
+}

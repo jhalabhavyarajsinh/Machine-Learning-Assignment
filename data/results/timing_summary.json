@@ -1,0 +1,6 @@
+{
+  "Ridge_sklearn_50k": 0.02,
+  "RF_sklearn_50k": 2.15,
+  "LogReg_sklearn_50k": 0.03,
+  "GBT_sklearn_50k": 1.48
+}

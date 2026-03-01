@@ -1,0 +1,13 @@
+task,model,metric,value
+Regression,LinearRegression,RMSE,0.06147227655903043
+Regression,LinearRegression,R2,0.999945021353759
+Regression,RandomForest,RMSE,0.3240010071039546
+Regression,RandomForest,R2,0.9984726865790478
+Regression,GBTRegressor,RMSE,0.35536981312446764
+Regression,GBTRegressor,R2,0.9981626304463173
+Classification,LogisticRegression,AUC,0.8872220639695295
+Classification,LogisticRegression,Accuracy,0.9630755713000607
+Classification,RandomForest,AUC,0.8954361847985908
+Classification,RandomForest,Accuracy,0.9642680316036848
+Classification,GBTClassifier,AUC,0.8922026793857443
+Classification,GBTClassifier,Accuracy,0.9612833941185905
